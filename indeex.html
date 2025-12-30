@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy New Year 2026 ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Music -->
+<audio id="bgMusic" loop>
+  <source src="lejaa.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Tap to play -->
+<div class="music-btn" onclick="playMusic()">🎶 Tap to feel my love</div>
+
+<div class="container">
+  <h1>🎆 Happy New Year 2026 🎆</h1>
+  <p class="subtitle">
+    For <b>My cutie pookie 😘💘</b><br>
+    From: <b>Divyansh</b> ❤️
+  </p>
+
+  <div class="folders">
+    <div class="folder" onclick="openFolder('one')">💌 Love Letter 1</div>
+    <div class="folder" onclick="openFolder('two')">💖 Love Letter 2</div>
+    <div class="folder" onclick="openFolder('three')">🎀 Love Letter 3</div>
+  </div>
+</div>
+
+<!-- Letter Popup -->
+<div class="popup" id="popup">
+  <div class="letter">
+    <span class="close" onclick="closeFolder()">✖</span>
+    <p id="popup-text"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
